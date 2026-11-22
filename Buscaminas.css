@@ -1,0 +1,58 @@
+/* Estilo general de la ventana */
+.root {
+    -fx-background-color: #2c3e50;
+    -fx-font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+/* Texto del estado del juego */
+.estado {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #ecf0f1;
+    -fx-min-width: 200px;
+}
+
+/* Botón de reinicio */
+.boton-reinicio {
+    -fx-background-color: #f39c12;
+    -fx-text-fill: white;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-padding: 8px 15px;
+    -fx-border-radius: 5px;
+    -fx-background-radius: 5px;
+    -fx-cursor: hand;
+}
+
+.boton-reinicio:hover {
+    -fx-background-color: #e67e22; 
+}
+
+/* Casillas del tablero */
+.button.casilla {
+    -fx-background-color: #7f8c8d; 
+    -fx-border-color: #34495e; 
+    -fx-border-width: 2px;
+    -fx-font-size: 20px;
+    -fx-border-radius: 4px;
+    -fx-background-radius: 4px;
+    -fx-font-size: 18px;
+    -fx-cursor: hand;
+}
+
+/* Cuando pasamos el ratón por encima */
+.button.casilla:hover {
+    -fx-background-color: #95a5a6; 
+}
+
+/* Cuando la casilla ya está abierta */
+.button.abierta {
+    -fx-background-color: #ecf0f1;
+    -fx-border-color: #bdc3c7;
+    -fx-cursor: default;
+}
+
+/* Cuando pasamos el ratón por encima */
+.button.abierta:hover {
+    -fx-background-color: #ecf0f1;
+}
